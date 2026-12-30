@@ -8,12 +8,12 @@
 </head>
 <body>
 <h1>Calories — Privacy Policy</h1>
-<p class="meta">Effective December 25, 2026 · Developer: Ivan Utikov</p>
+<p class="meta">Effective December 30, 2026 · Developer: Ivan Utikov</p>
 
-<p>Calories helps you keep a diary of what you eat. The diary stays on your device. Three things
-can leave it: a photo of a meal that you ask the app to estimate, only if you agree; the number of a
-barcode that the app does not know; and, if you agree to new dinners, which foods you often eat, without
-amounts or dates.</p>
+<p>Calories helps you keep a diary of what you eat. The diary stays on your device. Three things can
+leave it without you sending them yourself: a photo of a meal that you ask the app to estimate, only if you
+agree; what you say or type about your food, when the app wants help to read it, only if you agree; and the
+number of a barcode that the app does not know.</p>
 
 <h2>Photos of meals</h2>
 <p>The app can estimate the calories, protein, fat and carbs of a meal from a photo. This is done by an
@@ -23,14 +23,16 @@ your permission. Without it nothing is sent, and the rest of the app works as us
 <ul>
   <li>the photo you took or chose, without its place and time;</li>
   <li>on iPhones that can measure distance, how many centimetres the photo covers;</li>
-  <li>what you write about the meal, and your corrections, when you ask for a new estimate;</li>
+  <li>what you write about the meal;</li>
+  <li>when you ask for a new estimate, the foods of the last one and what you changed, added or removed;</li>
+  <li>the language of the app, its version and the version of iOS;</li>
   <li>a code, made with Apple's App Attest, which shows that the request comes from this app on your
   device.</li>
 </ul>
 <p>As with any internet connection, the service also sees your IP address. The app does not send your
 name, your email address or your diary.</p>
-<p>Anthropic keeps this data for about 30 days and then deletes it. It may keep it longer for a safety
-investigation or where the law requires it. By default Anthropic does not use data sent this way to
+<p>Anthropic deletes this data within 30 days. It may keep it longer where the law requires it or where its
+safety checks flag it, then for up to 2 years. By default Anthropic does not use data sent this way to
 train its models. See <a href="https://www.anthropic.com/privacy">Anthropic's privacy policy</a>.</p>
 <p>We do not receive your photos and have no server that stores them. The app keeps a photo on your
 device until you save the meal or delete the photo, and then deletes it. The original in your photo
@@ -38,45 +40,63 @@ library is not touched.</p>
 <p>You can take your permission back at any time in the app, under "Photos and AI". No more photos are
 sent then.</p>
 
-<h2>New dinners</h2>
-<p>If you allow it, the app asks an AI made by Anthropic to suggest dinners to you. Each time you ask, it
-sends which foods you often eat, which only now and then and which a lot this week, your usual dinners in
-words such as "chicken, rice, tomato, 9 times", whether you eat them cooked or cold, what you cook with,
-which of your dinners to change and how, some foods that are not in your diary yet, the language of the
-app, the region set on your phone, and the names of the dinners it suggested before. These come from your
-diary, but without amounts, calories or dates, and never with the name of a food you typed in.</p>
-<p>It also sends the list of foods the AI may use. What you said you never eat is left out of that list,
-and the app does not say why. Somebody who knows the full list could still guess from what is missing, for
-example, that you have an allergy.</p>
-<p>Your name, weight, height, age and goals are not sent. A code made with Apple's App Attest shows that
-the request comes from this app on your device, and as with any internet connection the service also sees
-your IP address. Anthropic keeps the request for up to about 30 days and then deletes it, and longer only
-for a safety investigation or where the law requires it. By default Anthropic does not use data sent this
-way to train its models.</p>
-<p>You can take your permission back at any time in Settings, under "New dinners and AI". Nothing more is
+<h2>What you say or type</h2>
+<p>When you say what you ate, the speech recognition of iOS turns it into text. The sound is not sent to us or
+to Anthropic, and the app does not keep it.</p>
+<p>Your iPhone finds the foods and amounts in the text by itself. With longer lines, and with those it
+is not sure about, the AI service of Anthropic can help. The app asks for your permission first. Without it
+nothing is sent, and your iPhone reads every line alone.</p>
+<p>Anthropic then receives:</p>
+<ul>
+  <li>the line as text, as you said or typed it. It can be sent at a pause, before you have finished;</li>
+  <li>the version of the app and of iOS;</li>
+  <li>a code, made with Apple's App Attest, which shows that the request comes from this app on your
+  device.</li>
+</ul>
+<p>As with any internet connection, the service also sees your IP address. Your diary, your goals and the
+list of your own foods are not sent. Anthropic keeps the line as long as a photo, as described above, and by
+default does not use it to train its models.</p>
+<p>You can take your permission back at any time in Settings, under "Dictation and AI". Nothing more is
 sent then.</p>
 
 <h2>Barcodes</h2>
 <p>When you scan or type a barcode, the app first looks in its own list on your device. If the product is
 not there, it sends the number of the barcode to Open Food Facts, a public database of foods run by a
 non-profit association in France, to ask for the product. As with any internet connection, Open Food
-Facts also sees your IP address. By its own policy it keeps such records for 3 years. The app sends
-nothing else: not your name, not your diary, not how much you ate. See
+Facts also sees your IP address. By its own policy it keeps such records for 3 years. With the
+number go the name and version of the app and the address of its support page. Your name, your diary and how
+much you ate are not sent. See
 <a href="https://world.openfoodfacts.org/privacy">Open Food Facts' privacy policy</a>.</p>
 <p>The camera's picture is used on the device to read the barcode. It is not sent anywhere and not
 kept.</p>
 
-<h2>What stays on the device</h2>
-<p>Your diary, your foods and goals, and the numbers you enter to work out a goal, such as weight and
-height, are kept on the device. They are not sent to us or to anyone else, except what is named above
-under "New dinners" if you allow it. They are included in your
-device's own backups if you use them, and deleting the app deletes them from the device.</p>
-<p>The app also keeps a count of the photos and new dinners you have used. It contains no photos and no
-foods, and it may stay on the device after the app is deleted.</p>
+<h2>Apple Health</h2>
+<p>The app uses Apple Health only if you turn it on, and you choose there what it may read and save.</p>
+<p><strong>Calories you burn.</strong> If you turn this on, the app reads Active Energy and adds it to your
+calorie goal of the day.</p>
+<p><strong>Your weight.</strong> If you allow it, the app reads your weight, for example from your scale, to
+show it and to work out and check your goal. It can also save the weights you type in the app to Apple
+Health, those from before you turned it on included. If you change or remove such a weight in the app, it
+changes there. The app never changes a weight that comes from your scale or from another app.</p>
+<p>What the app reads from Apple Health is not sent to us or to anyone else, Anthropic included, and is never
+used for advertising. It is not kept in your diary or in a backup of the app. A goal that was worked out with
+it is kept like your other goals. What is in Apple Health may be synced by Apple through your iCloud,
+depending on the settings of your device.</p>
+<p>You can turn both off at any time in the app or in the settings of your iPhone, under Privacy &amp;
+Security, Health.</p>
 
-<h2>Camera and photo library</h2>
+<h2>What stays on the device</h2>
+<p>Your diary, your foods and your goals are kept on the device and are included in its own backups if you
+use them. Your weight, height and answers about your body are kept on the device too, but the app keeps them
+out of those backups. None of it is sent to us. It leaves the device only as this page says, or when you
+save or share a copy of your diary yourself.</p>
+<p>Deleting the app deletes all this from the device. What the app saved in Apple Health stays there.</p>
+<p>The app also keeps a count of the photos you have used. It contains no photos and no foods, and it may stay
+on the device after the app is deleted.</p>
+
+<h2>Camera, microphone and photo library</h2>
 <p>The app uses the camera only when you take a photo of a meal or scan a barcode. From the photo library
-it gets only the picture you choose.</p>
+it gets only the picture you choose. It uses the microphone only while you say what you ate.</p>
 
 <h2>Notifications</h2>
 <p>Reminders are created on the device. No notification is sent from a server.</p>
